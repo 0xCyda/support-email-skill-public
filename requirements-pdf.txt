@@ -1,0 +1,2 @@
+# Optional: original-email evidence / PDF inspection, not required for API scans.
+PyMuPDF>=1.26,<2

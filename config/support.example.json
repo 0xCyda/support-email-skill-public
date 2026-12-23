@@ -1,0 +1,55 @@
+{
+  "store_name": "Example Store",
+  "store_domain": "example.com",
+  "support_email": "support@example.com",
+  "signature_name": "Support team",
+  "timezone": "UTC",
+  "order_prefix": "ORD",
+  "gmail": {
+    "auth": "oauth",
+    "scopes": ["https://www.googleapis.com/auth/gmail.readonly"],
+    "scan_queries": ["in:inbox", "in:spam"],
+    "expected_account": "support@example.com"
+  },
+  "shopify": {
+    "mode": "api",
+    "shop": "your-store.myshopify.com",
+    "api_version": "2026-10",
+    "required_read_scopes": ["read_orders", "read_products", "read_customers"]
+  },
+  "schedule": {
+    "enabled": false,
+    "cron": "0 0,3,6,9,12,15,18,21 * * *",
+    "full_scan_required": true
+  },
+  "policy_file": "config/policy.local.md",
+  "catalogue": {
+    "legacy_upsell_sku": ""
+  },
+  "tracking": {
+    "restricted_origin_suffixes": []
+  },
+  "media": {
+    "enabled": false,
+    "keywords": [],
+    "owner_bio": "",
+    "response_template": "",
+    "archive_irrelevant": false
+  },
+  "warehouse": {
+    "enabled": false,
+    "method": "whatsapp_web",
+    "url": "https://web.whatsapp.com/",
+    "allowed_hosts": ["web.whatsapp.com"],
+    "browser_adapter": "local_browser_control",
+    "require_exact_chat_verification": true,
+    "require_send_evidence": true
+  },
+  "legacy": {
+    "enabled": false,
+    "policy_reviewed": false,
+    "warehouse_chat": "Warehouse",
+    "allow_email_sends": false,
+    "allow_shopify_writes": false
+  }
+}
